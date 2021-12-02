@@ -22,9 +22,9 @@ When naming your storage account, keep these rules in mind:
 The following table lists the format of the endpoint for each of the Azure Storage services.
 |Storage service|Endpoint|
 |---------------|--------|
-|Blob storage|https://<storage-account>.blob.core.windows.net|
-|Data Lake Storage Gen2|https://<storage-account>.dfs.core.windows.net|
-|Azure Files|https://<storage-account>.file.core.windows.net|
-|Queue storage|https://<storage-account>.queue.core.windows.net|
-|Table storage	https://<storage-account>.table.core.windows.net
+|Blob storage|`https://<storage-account>.blob.core.windows.net`|
+|Data Lake Storage Gen2|`https://<storage-account>.dfs.core.windows.net`|
+|Azure Files|`https://<storage-account>.file.core.windows.net`|
+|Queue storage|`https://<storage-account>.queue.core.windows.net`|
+|Table storage|`https://<storage-account>.table.core.windows.net`|
 
