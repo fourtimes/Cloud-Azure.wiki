@@ -28,3 +28,8 @@ The following table lists the format of the endpoint for each of the Azure Stora
 |Queue storage|`https://<storage-account>.queue.core.windows.net`|
 |Table storage|`https://<storage-account>.table.core.windows.net`|
 
+### Migrate a storage account:-
+The following table summarizes and points to guidance on how to move, upgrade, or migrate a storage account:
+|Migration scenario|Details|
+|------------------|-------|
+|Move a storage account to a different subscription|Azure Resource Manager provides options for moving a resource to a different subscription. For more information, see Move resources to a new resource group or subscription.|
