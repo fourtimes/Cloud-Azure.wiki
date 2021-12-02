@@ -38,7 +38,11 @@ The following table summarizes and points to guidance on how to move, upgrade, o
 |Upgrade to a general-purpose v2 storage account|You can upgrade a general-purpose v1 storage account or Blob storage account to a general-purpose v2 account. Note that this action cannot be undone.|
 Migrate a classic storage account to **Azure Resource Manager**|The Azure Resource Manager deployment model is superior to the classic deployment model in terms of functionality, scalability, and security. For more information about migrating a classic storage account to Azure Resource Manager, see the "Migration of storage accounts" section of Platform-supported migration of IaaS resources from classic to Azure Resource Manager.|
 ***
-#### Transfer data into a storage account:-
-1. Microsoft provides services and utilities for importing your data from on-premises storage devices or third-party cloud storage providers. Which solution you use depends on the quantity of data you're transferring.
+### Transfer data into a storage account:-
+*  Microsoft provides services and utilities for importing your data from on-premises storage devices or third-party cloud storage providers. Which solution you use depends on the quantity of data you're transferring.
+***
+### Storage account encryption:-
+*  All data in your storage account is automatically encrypted on the service side.
 ***
 
+Reference Documentation - https://docs.microsoft.com/en-us/azure/storage/common/storage-account-overview
