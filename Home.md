@@ -32,4 +32,5 @@ The following table lists the format of the endpoint for each of the Azure Stora
 The following table summarizes and points to guidance on how to move, upgrade, or migrate a storage account:
 |Migration scenario|Details|
 |------------------|-------|
-|Move a storage account to a different subscription|Azure Resource Manager provides options for moving a resource to a different subscription. For more information, see Move resources to a new resource group or subscription.|
+|Move a storage account to a different subscription|Azure Resource Manager provides options for moving a resource to a different subscription|
+|Move a storage account to a different resource group|	Azure Resource Manager provides options for moving a resource to a different resource group.
