@@ -1,1 +1,1 @@
-Welcome to the Cloud-Azure Storage Account Resources
+Welcome to the Cloud-Azure Storage Account Resource
