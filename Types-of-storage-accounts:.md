@@ -1,4 +1,3 @@
-### Types of storage accounts:-
 * Azure Storage offers several types of storage accounts. Each type supports different features and has its own pricing model. Consider these differences before you create a storage account to determine the type of account that's best for your applications.
 
 |Type of storage account|Supported storage services|Redundancy options|Usage|
